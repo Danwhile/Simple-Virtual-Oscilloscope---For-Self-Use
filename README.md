@@ -1,4 +1,5 @@
 # 虚拟示波器
+<img width="2560" height="1440" alt="image" src="https://github.com/user-attachments/assets/5cfc607b-0d5d-45fd-ba35-53e38ff90f14" />
 
 适用于 Windows 10 x64 的本地音频示波器。双击 `bin\VirtualScope-v1.5.0.exe` 即可运行本版，无需安装运行库。要从源码构建，在项目目录运行 `build.cmd`，脚本会查找已安装的 Visual Studio C++ Build Tools 和 Windows SDK，输出 `bin\VirtualScope.exe`。
 
